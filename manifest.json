@@ -1,0 +1,21 @@
+{
+  "id": "note-alchemy",
+  "name": "NoteAlchemy",
+  "version": "4.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "把 AI 对话炼成结构化知识 — 智能分析 · 自动分类 · 双链笔记",
+  "author": "yunqingchun",
+  "repository": "https://github.com/yunqingchun/note-alchemy",
+  "authorUrl": "https://github.com/yunqingchun",
+  "fundingUrl": "https://github.com/sponsors/yunqingchun",
+  "lastRelease": "2026-04-24",
+  "category": "4",
+  "tags": [
+    "ai",
+    "automation",
+    "knowledge management",
+    "note-taking",
+    "productivity"
+  ],
+  "supportedPlatforms": ["desktop"]
+}

@@ -1,0 +1,214 @@
+/* NoteAlchemy Plugin Styles */
+
+/* Modal styles */
+.note-alchemy-modal {
+  max-width: 95vw;
+  width: 900px;
+}
+
+.note-alchemy-modal .modal-content {
+  padding: 20px;
+}
+
+/* Scratch pad textarea */
+.note-alchemy-scratch-pad {
+  width: 100%;
+  min-height: 150px;
+  font-family: var(--font-monospace);
+  font-size: 14px;
+  line-height: 1.6;
+  padding: 12px;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 6px;
+  background: var(--background-primary);
+  resize: vertical;
+}
+
+/* Analysis cards */
+.note-alchemy-card {
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 12px;
+  background: var(--background-secondary);
+}
+
+.note-alchemy-card-title {
+  font-weight: 600;
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.note-alchemy-card-meta {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-bottom: 12px;
+}
+
+/* Confidence badge */
+.confidence-high {
+  color: var(--text-success);
+}
+
+.confidence-medium {
+  color: var(--text-warning);
+}
+
+.confidence-low {
+  color: var(--text-error);
+}
+
+/* Action buttons */
+.note-alchemy-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.note-alchemy-actions button {
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 13px;
+}
+
+/* Dashboard styles */
+.note-alchemy-dashboard {
+  padding: 20px;
+}
+
+.dashboard-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.stat-card {
+  background: var(--background-secondary);
+  padding: 16px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.stat-value {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--text-accent);
+}
+
+.stat-label {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+/* Tag distribution */
+.tag-bar {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.tag-bar-label {
+  width: 100px;
+  font-size: 13px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.tag-bar-fill {
+  flex: 1;
+  height: 20px;
+  background: var(--background-modifier-border);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.tag-bar-progress {
+  height: 100%;
+  background: var(--interactive-accent);
+  border-radius: 4px;
+  transition: width 0.3s ease;
+}
+
+.tag-bar-count {
+  width: 40px;
+  text-align: right;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+/* Settings */
+.note-alchemy-setting-item {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--background-modifier-border);
+}
+
+.note-alchemy-setting-item:last-child {
+  border-bottom: none;
+}
+
+/* Preview modal */
+.suggestion-preview-modal {
+  width: 95vw;
+  max-width: 1400px;
+}
+
+.suggestion-item {
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 6px;
+  padding: 12px;
+  margin-bottom: 8px;
+}
+
+.suggestion-type {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.suggestion-type-correction {
+  background: var(--background-modifier-error);
+  color: var(--text-error);
+}
+
+.suggestion-type-warning {
+  background: var(--background-modifier-warning);
+  color: var(--text-warning);
+}
+
+.suggestion-type-tip {
+  background: var(--background-modifier-success);
+  color: var(--text-success);
+}
+
+.suggestion-type-addition {
+  background: var(--interactive-accent);
+  color: var(--text-on-accent);
+}
+
+.suggestion-type-polish {
+  background: var(--text-accent);
+  color: var(--text-on-accent);
+}
+
+.suggestion-type-format {
+  background: var(--text-muted);
+  color: var(--background-primary);
+}
+
+/* Draggable modal */
+.draggable-modal {
+  position: fixed;
+  resize: both;
+  overflow: auto;
+}
+
+.draggable-modal .modal-title {
+  cursor: move;
+  user-select: none;
+}
